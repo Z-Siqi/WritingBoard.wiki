@@ -1,4 +1,4 @@
-# FAQ
+# Frequently Asked Questions
 
 * **Text-related function have issue?** - Please create a new issue to let me know.
 * **The widget not loading?** - Please do not block the app start from background.
